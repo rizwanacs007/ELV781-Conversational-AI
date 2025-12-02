@@ -1,0 +1,10 @@
+# Perplexity API Key (or OpenAI)
+OPENAI_API_KEY=pplx-
+# API Provider
+API_PROVIDER=perplexity
+
+# App Configuration
+APP_DEBUG=false
+
+# Motivation Styles
+AVAILABLE_STYLES=encouraging,tough-love,gentle,humor,stoic,spiritual
